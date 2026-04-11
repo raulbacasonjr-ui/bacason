@@ -1,75 +1,146 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
+ body {
+     font-family: Arial;
+     background: #21c013;
+ }
 
-body {
-    background: #f4f6f9;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-}
+ .login-box {
+     width: 500px;
+     margin: 100px auto;
+     padding: 20px;
+     background: rgb(49, 38, 38);
+     border-radius: 10px;
+     box-shadow: 0 0 10px gray;
+ }
 
-/* Container */
-.container {
-    background: #fff;
-    padding: 25px;
-    width: 100%;
-    max-width: 500px;
-    border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-}
+ input {
+     width: 95%;
+     padding: 10px;
+     margin: 8px 0;
+ }
 
-/* Headings */
-h2 {
-    text-align: center;
-    margin-bottom: 20px;
-}
+ button {
+     width: 100%;
+     padding: 10px;
+     background: #007BFF;
+     color: white;
+     border: none;
+ }
 
-/* Inputs */
-label {
-    margin-top: 10px;
-    display: block;
-}
+ <style>
 
-input,
-select {
-    width: 100%;
-    padding: 10px;
-    margin-top: 5px;
-    border-radius: 5px;
-    border: 1px solid #ccc;
-}
+ /* Reset */
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
 
-/* Buttons */
-.btn {
-    margin-top: 15px;
-    width: 100%;
-    padding: 10px;
-    background: #007bff;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
+ /* BODY DESIGN (MAIN UPGRADE) */
+ body {
+     height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
 
-.btn:hover {
-    background: #0056b3;
-}
+     /* Gradient background */
+     background: linear-gradient(135deg, #667eea, #764ba2);
 
-.btn-export {
-    display: block;
-    margin-top: 15px;
-    text-align: center;
-    color: #007bff;
-}
+     /* Optional animation */
+     background-size: 200% 200%;
+     animation: gradientMove 8s ease infinite;
+ }
 
-/* Responsive */
-@media (max-width: 600px) {
-    .container {
-        padding: 15px;
-    }
-}
+ /* Smooth gradient animation */
+ @keyframes gradientMove {
+     0% {
+         background-position: 0% 50%;
+     }
+
+     50% {
+         background-position: 100% 50%;
+     }
+
+     100% {
+         background-position: 0% 50%;
+     }
+ }
+
+ /* Login Box */
+ .login-box {
+     width: 380px;
+     padding: 35px;
+     background: rgba(255, 255, 255, 0.95);
+     border-radius: 15px;
+
+     /* Glass effect */
+     backdrop-filter: blur(10px);
+
+     /* Shadow */
+     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+
+     text-align: center;
+
+     /* Animation */
+     animation: fadeIn 1s ease;
+ }
+
+ @keyframes fadeIn {
+     from {
+         opacity: 0;
+         transform: translateY(30px);
+     }
+
+     to {
+         opacity: 1;
+         transform: translateY(0);
+     }
+ }
+
+ /* Title */
+ h2 {
+     margin-bottom: 20px;
+     color: #333;
+ }
+
+ /* Inputs */
+ input {
+     width: 100%;
+     padding: 12px;
+     margin: 10px 0;
+     border: none;
+     border-radius: 8px;
+     background: #f1f1f1;
+     font-size: 14px;
+     transition: 0.3s;
+ }
+
+ /* Input focus */
+ input:focus {
+     outline: none;
+     background: #e0e0ff;
+     box-shadow: 0 0 5px #667eea;
+ }
+
+ /* Button */
+ button {
+     width: 100%;
+     padding: 12px;
+     margin-top: 10px;
+     background: linear-gradient(135deg, #667eea, #764ba2);
+     color: white;
+     border: none;
+     border-radius: 8px;
+     font-size: 16px;
+     cursor: pointer;
+     transition: 0.3s;
+ }
+
+ /* Button hover */
+ button:hover {
+     transform: translateY(-2px);
+     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+ }
+
+
+ </style>
